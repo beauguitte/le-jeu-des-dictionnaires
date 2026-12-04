@@ -6,3 +6,5 @@ Pumain, Paquot, Kleinschmager, 2006, _Dictionnaire la ville et l'urbain_, Econom
 
 Damon, Paquot, 2021, _Les 100 mots de la ville_, Que sais-je ?, PUF. [https://groupefmr.hypotheses.org/6750](https://groupefmr.hypotheses.org/6750)
 
+Bihr, Pfefferkorn, 2014, _Dictionnaire des inégalités_, Armand Colin. [https://groupefmr.hypotheses.org/6802](https://groupefmr.hypotheses.org/6802)
+
